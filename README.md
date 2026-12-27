@@ -2,6 +2,9 @@
 
 An end-to-end machine learning project that predicts potential industrial machine failures using sensor data.
 
+**Live Render Deployment**
+https://industrial-predictive-maintenance-3ivf.onrender.com
+
 ## Project Overview
 
 This project uses machine learning to identify potential machine failures based on:
